@@ -1,0 +1,18 @@
+{
+  "$schema": "https://artworks.studio/schemas/plugin-manifest.json",
+  "id": "artworks-studio-plugin-effect-clouds",
+  "name": "Scene Clouds",
+  "version": "0.1.0",
+  "minAppVersion": "0.11.0",
+  "description": "Community scene-effect plugin for soft cloud layers.",
+  "author": "Art.Works! Studio Community",
+  "contributes": {
+    "backdrops": [
+      {
+        "id": "scene-clouds",
+        "provider": "./dist/index.js"
+      }
+    ]
+  },
+  "permissions": []
+}
