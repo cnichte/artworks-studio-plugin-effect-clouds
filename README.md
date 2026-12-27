@@ -6,6 +6,6 @@ Enthaelt:
 
 - manifest.json
 - src/index.ts
-- dist/index.js
+- dist/sandbox.js
 
 Das Plugin liefert nur SceneEffects (keine Backdrop-Welten) und ersetzt den Effekt-Typ `clouds` ueber `replacesKinds`.

@@ -6,11 +6,16 @@
   "minAppVersion": "0.11.0",
   "description": "Community scene-effect plugin for soft cloud layers.",
   "author": "Art.Works! Studio Community",
+  "runtime": {
+    "sandbox": {
+      "sceneEffects": "./dist/sandbox.js"
+    }
+  },
   "contributes": {
-    "backdrops": [
+    "sceneEffects": [
       {
         "id": "scene-clouds",
-        "provider": "./dist/index.js"
+        "provider": "./dist/sandbox.js"
       }
     ]
   },
